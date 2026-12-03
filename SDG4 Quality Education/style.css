@@ -1,0 +1,124 @@
+/* Whole page */
+body {
+	font-family: Arial, sans-serif;
+	background-color: #f4f1ec;
+	color: #333333;
+	max-width: 800px;
+	margin: 0 auto;
+	padding: 20px;
+}
+
+/* Navigation bar */
+nav {
+	background-color: #c5192d;
+	padding: 12px;
+	border-radius: 6px;
+}
+
+nav a {
+	color: white;
+	text-decoration: none;
+	margin-right: 15px;
+}
+
+nav a:hover {
+	text-decoration: underline;
+}
+
+/* Headings and links */
+h1 {
+	color: #c5192d;
+}
+
+h2 {
+	color: #2a6f97;
+	border-bottom: 2px solid #2a6f97;
+	padding-bottom: 4px;
+}
+
+h3 {
+	color: #2a6f97;
+}
+
+a {
+	color: #2a6f97;
+}
+
+/* Space between sections */
+section {
+	margin-top: 40px;
+}
+
+/* Extra info is hidden until Read more is clicked */
+.extra-info {
+	display: none;
+}
+
+/* Table */
+table {
+	border-collapse: collapse;
+	background-color: white;
+}
+
+th {
+	background-color: #2a6f97;
+	color: white;
+}
+
+th,
+td {
+	border: 1px solid #999999;
+	padding: 8px;
+}
+
+/* Quiz questions */
+.question {
+	background-color: white;
+	border: 1px solid #cccccc;
+	border-radius: 6px;
+	padding: 10px 15px;
+	margin-bottom: 15px;
+}
+
+/* Colours for right and wrong answers */
+.correct {
+	border: 2px solid green;
+}
+
+.wrong {
+	border: 2px solid red;
+}
+
+/* Buttons */
+button {
+	background-color: #c5192d;
+	color: white;
+	border: none;
+	padding: 8px 20px;
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+button:hover {
+	background-color: #a01424;
+}
+
+/* Quiz score */
+#quizResult {
+	font-weight: bold;
+	font-size: 18px;
+}
+
+/* Footer */
+footer {
+	margin-top: 40px;
+	padding: 10px;
+	background-color: #333333;
+	color: white;
+	text-align: center;
+	border-radius: 6px;
+}
+
+footer p {
+	margin: 0;
+}
