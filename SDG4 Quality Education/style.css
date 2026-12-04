@@ -1,52 +1,71 @@
 /* Whole page */
 body {
-	font-family: Arial, sans-serif;
-	background-color: #f4f1ec;
+	font-family: "Segoe UI", Arial, sans-serif;
+	background-color: #fff8f0;
 	color: #333333;
-	max-width: 800px;
+	max-width: 900px;
 	margin: 0 auto;
 	padding: 20px;
 }
 
-/* Navigation bar */
-nav {
+/* Top banner */
+header {
 	background-color: #c5192d;
-	padding: 12px;
-	border-radius: 6px;
-}
-
-nav a {
 	color: white;
-	text-decoration: none;
-	margin-right: 15px;
+	text-align: center;
+	padding: 30px 20px;
+	border-radius: 20px;
 }
 
-nav a:hover {
-	text-decoration: underline;
+header h1 {
+	font-size: 40px;
+	margin: 5px 0;
 }
 
-/* Headings and links */
-h1 {
+/* Small SDG 4 label above the title */
+.goal-number {
+	display: inline-block;
+	background-color: white;
 	color: #c5192d;
+	font-weight: bold;
+	padding: 4px 14px;
+	border-radius: 20px;
+	margin: 0;
 }
 
-h2 {
-	color: #2a6f97;
-	border-bottom: 2px solid #2a6f97;
-	padding-bottom: 4px;
+/* Dotted lines that split up the page */
+hr {
+	border: none;
+	border-top: 3px dotted #e8b4b8;
+	margin: 25px 0;
 }
 
-h3 {
-	color: #2a6f97;
+/* Grid that holds the four cards */
+.cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+	align-items: start;
+	gap: 20px;
 }
 
-a {
-	color: #2a6f97;
+/* Each target card */
+.card {
+	background-color: white;
+	padding: 20px;
+	border-radius: 16px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
-/* Space between sections */
-section {
-	margin-top: 40px;
+.card h2 {
+	color: #c5192d;
+	font-size: 20px;
+	margin: 5px 0;
+}
+
+/* Big emoji at the top of each card */
+.icon {
+	font-size: 40px;
+	margin: 0;
 }
 
 /* Extra info is hidden until Read more is clicked */
@@ -54,39 +73,48 @@ section {
 	display: none;
 }
 
-/* Table */
-table {
-	border-collapse: collapse;
+/* Quiz box */
+#quiz {
 	background-color: white;
+	padding: 20px;
+	border-radius: 16px;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
 }
 
-th {
-	background-color: #2a6f97;
-	color: white;
+#quiz h2 {
+	color: #c5192d;
+	margin-top: 0;
 }
 
-th,
-td {
-	border: 1px solid #999999;
-	padding: 8px;
-}
-
-/* Quiz questions */
+/* Each quiz question */
 .question {
-	background-color: white;
-	border: 1px solid #cccccc;
-	border-radius: 6px;
-	padding: 10px 15px;
-	margin-bottom: 15px;
+	background-color: #fff8f0;
+	border: 2px solid #f0e0d0;
+	border-radius: 12px;
+	padding: 5px 15px 12px;
+	margin-bottom: 12px;
+}
+
+.question p {
+	font-weight: bold;
+}
+
+/* Put each answer on its own line */
+.question label {
+	display: block;
+	margin: 5px 0;
+	cursor: pointer;
 }
 
 /* Colours for right and wrong answers */
 .correct {
-	border: 2px solid green;
+	border-color: #3aa655;
+	background-color: #eafaee;
 }
 
 .wrong {
-	border: 2px solid red;
+	border-color: #e05555;
+	background-color: #fdeaea;
 }
 
 /* Buttons */
@@ -94,8 +122,10 @@ button {
 	background-color: #c5192d;
 	color: white;
 	border: none;
-	padding: 8px 20px;
-	border-radius: 4px;
+	padding: 10px 22px;
+	border-radius: 30px;
+	font-family: inherit;
+	font-size: 15px;
 	cursor: pointer;
 }
 
@@ -106,19 +136,12 @@ button:hover {
 /* Quiz score */
 #quizResult {
 	font-weight: bold;
-	font-size: 18px;
+	font-size: 20px;
+	color: #c5192d;
 }
 
 /* Footer */
 footer {
-	margin-top: 40px;
-	padding: 10px;
-	background-color: #333333;
-	color: white;
 	text-align: center;
-	border-radius: 6px;
-}
-
-footer p {
-	margin: 0;
+	color: #888888;
 }

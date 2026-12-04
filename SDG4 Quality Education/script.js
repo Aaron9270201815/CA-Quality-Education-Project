@@ -42,7 +42,7 @@ checkButton.addEventListener("click", function () {
 	// Go through each question one at a time
 	for (let i = 0; i < questions.length; i++) {
 
-		// Find the radio button the user picked for this question
+		// Find the answer the user picked for this question
 		let picked = document.querySelector("input[name='q" + (i + 1) + "']:checked");
 
 		// Remove any old colours from the last check
@@ -57,6 +57,10 @@ checkButton.addEventListener("click", function () {
 		}
 	}
 
-	// Show the score on the page
-	quizResult.textContent = "You got " + score + " out of " + questions.length + "!";
+	// Show the score with a friendly message
+	if (score === 5) {
+		quizResult.textContent = "You got 5 out of 5. Perfect!";
+	} else {
+		quizResult.textContent = "You got " + score + " out of 5. Have another go!";
+	}
 });
