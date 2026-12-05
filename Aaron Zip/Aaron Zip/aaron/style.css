@@ -8,6 +8,31 @@ body {
 	padding: 20px;
 }
 
+/* Link bar to the other group pages */
+nav {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	gap: 8px;
+	margin-bottom: 15px;
+}
+
+nav a {
+	color: #c5192d;
+	background-color: white;
+	text-decoration: none;
+	padding: 6px 14px;
+	border-radius: 20px;
+	box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* Highlight the page you are on */
+nav a:hover,
+nav a.active {
+	background-color: #c5192d;
+	color: white;
+}
+
 /* Top banner */
 header {
 	background-color: #c5192d;
